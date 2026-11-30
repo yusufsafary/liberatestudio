@@ -10,7 +10,6 @@ Canvas Nº 1, Harbour at Dawn, opens 30 Nov 2026 and seals 30 Nov 2026 at 13:00 
 - Tokenomics: https://liberatestudio.dev/tokenomics
 - Whitepaper: https://liberatestudio.dev/whitepaper
 - Docs: https://liberatestudio.dev/docs
-- Swap (Pool Soon): https://liberatestudio.dev/swap
 - About: https://liberatestudio.dev/about
 - Terms of Use: https://liberatestudio.dev/terms
 - Privacy Policy: https://liberatestudio.dev/privacy
