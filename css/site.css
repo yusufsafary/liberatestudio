@@ -13,6 +13,7 @@
   --grey: #A09C92; --hair: #4C483B; --bronze: #181510;
 }
 * { box-sizing: border-box; margin: 0; padding: 0; }
+[hidden] { display: none !important; }
 html { overflow-x: clip; }
 body {
   background:
@@ -96,6 +97,10 @@ main { max-width: 1240px; margin: 0 auto; padding: 0 20px; }
   text-transform: uppercase; white-space: nowrap;
 }
 .sec-rule { flex: 1; border-top: 1px solid var(--hair); min-width: 20px; }
+@media (max-width: 560px) {
+  .sec-label { white-space: normal; letter-spacing: .16em; line-height: 1.9; }
+  .sec-head { align-items: baseline; }
+}
 
 /* vitrine + canvas */
 .vitrine {
