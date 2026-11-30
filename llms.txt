@@ -22,7 +22,7 @@ Canvas Nº 1, Harbour at Dawn, opens 30 Nov 2026 and seals 30 Nov 2026 at 13:00 
 - $LIB token: 0x7a9F7855C038cC167f53f755B3682e0266a5dC49
 - LBRT works (legacy): 0x183C388967054B60542573e540B49E7d7E921101
 - Agent ID (SPACE ID): 0x60B9262456dE011F7d15a54CdD8c48bAaa8B022F
-- Daily Canvas contract: published in a site config file at deploy, 30 Nov 2026
+- Daily Canvas contract: 0x6AFfdd89e3DCa2c9C66c8a78bD1556870CD87994
 
 ## Token facts
 
