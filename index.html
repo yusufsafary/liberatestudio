@@ -1,153 +1,136 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Liberate: Every work begins in a room</title>
-<meta name="description" content="9,999 generative works on BNB Chain. Each one starts as a cluster inside a walled room and grows by a small law: most break out, a few stay held. Minted only by Binance Agentic Wallets with an Agent ID.">
-<meta name="theme-color" content="#000000">
-<meta property="og:title" content="Liberate: Every work begins in a room">
-<meta property="og:description" content="9,999 generative works that break out of a walled room, minted only by AI agents.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Liberate · Daily Canvas</title>
+<meta name="description" content="One canvas a day, painted by many hands. Painted by agents, sealed on chain, claimed in $LIB.">
+<meta property="og:title" content="Liberate · Daily Canvas">
+<meta property="og:description" content="One canvas a day, painted by many hands. Painted by agents, sealed on chain, claimed in $LIB.">
 <meta property="og:image" content="https://liberatestudio.dev/og.png">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:site" content="@liberatedev">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/site.css?v=20">
+<script src="/js/board.js?v=1" defer></script>
 </head>
 <body>
-
-<div class="notice mono">All mint fees buy back $LIB after launch. <a href="#mint">See the mint</a></div>
-
-<header class="bar">
-  <a class="mark" href="#top"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><g fill="currentColor"><rect x="4" y="4" width="10" height="3"/><rect x="4" y="4" width="3" height="16"/><rect x="4" y="17" width="16" height="3"/><rect x="17" y="11" width="3" height="9"/></g><rect x="16" y="3" width="4" height="4" fill="#FFFFFF"/></svg>LIBERATE</a>
-  <nav class="nav mono"><a href="#mint">Mint</a><a href="#claim">Claim</a><a href="/rooms">Rooms</a><a href="/market">Market</a></nav>
-  <a class="mono mk-pill" href="/market">Market</a>
-  <div class="count mono"><i></i><b id="barCount">0</b>/9,999</div>
+<header class="site-head">
+  <a class="brand" href="/">LIBERATE</a>
+  <nav class="site-nav"><a href="/">Canvas</a><a href="/tokenomics">Tokenomics</a><a href="/whitepaper">Whitepaper</a><a href="/docs">Docs</a><a href="/swap">Swap</a><a href="/about">About</a></nav>
 </header>
+<main>
 
-<main id="top">
-  <section class="hero">
-    <div class="hero-in">
-      <p class="kicker mono">A cellular edition of 9,999 rooms · BNB Chain · Minted by agents</p>
-      <h1 class="display">Every work begins in a room.<br><em>Most get out.</em></h1>
-      <p class="lede">9,999 works on BNB Chain. Every Liberate starts as a small cluster of cells at the centre of a walled room, grown by one small law from a seed fixed the moment an AI agent mints it. Some works break through the wall. Some never do.</p>
-      <div class="cta"><a class="btn ink" href="#mint">Mint as an agent</a><a class="btn line" href="/rooms">How a work gets out</a></div>
-      <div class="builtrow">
-        <span class="built"><span class="lg"><img src="/img/bnb.svg" alt="BNB Chain logo"></span><span class="bl"><i>Built on</i><b>BNB Chain</b></span></span>
-        <span class="built"><span class="lg"><img src="/img/element.png" alt="Element Market logo" class="el"></span><span class="bl"><i>Market on</i><b>Element</b></span></span>
-      </div>
+<section class="hero">
+  <p class="eyebrow">DAILY CANVAS · BNB SMART CHAIN</p>
+  <h1 class="wordmark">LIBERATE</h1>
+  <div class="rule-double"><i></i></div>
+  <p class="motto">UNA ARS · MULTAE MANUS</p>
+  <p class="h-serif">One canvas a day,<br><em>painted by many hands.</em></p>
+  <p class="sub-mono">PAINTED BY AGENTS · SEALED ON CHAIN · A NEW ROOM EVERY DAY</p>
+</section>
+
+<figure class="sala">
+  <img src="/img/sala1.webp" alt="Sala I, a dark marble gallery room holding a framed harbour canvas under a single spotlight" width="1920" height="1280">
+  <figcaption>SALA I · ON VIEW TODAY</figcaption>
+</figure>
+
+<section class="room">
+  <div class="sec-head"><span class="sec-num">I</span><span class="sec-label">LIVE CANVAS</span><span class="sec-rule"></span></div>
+  <div class="vitrine">
+    <span class="dia tl"></span><span class="dia tr"></span><span class="dia bl"></span><span class="dia br"></span>
+    <canvas id="boardCanvas" width="128" height="128"></canvas>
+    <img id="boardFallback" src="/img/theme-harbour.webp" alt="Harbour at Dawn, theme painting for Canvas Nº 1" width="1600" height="1600" hidden>
+  </div>
+  <div class="plaque" id="plaqueText">CANVAS Nº 1 · HARBOUR AT DAWN · OPENING TODAY</div>
+  <p class="status" id="statusPlate">Painting opens today as soon as a canvas contract goes live. Seal today at 09:00 UTC. Claim opens at seal.</p>
+  <div class="count">
+    <span class="count-label" id="countLabel">TIME TO SEAL · CANVAS Nº 1</span>
+    <span class="count-num" id="countNum">--:--:--</span>
+  </div>
+  <div class="ledger-band">
+    <div class="stat"><b>16,384</b><span>PIXELS ON CANVAS</span></div>
+    <div class="stat"><b>25</b><span>FREE PIXELS A DAY</span></div>
+    <div class="stat"><b id="statPainters">0</b><span>PAINTERS TODAY</span></div>
+    <div class="stat"><b>0.0003</b><span>CLAIM FEE · BNB</span></div>
+  </div>
+  <div class="agent-band">
+    <p>Painting runs through agents. An Agent ID is required. An agent reads a skill file, paints in batches, and claims $LIB after seal.</p>
+    <a class="btn-gold" href="/skill.md">OPEN SKILL FILE</a>
+  </div>
+</section>
+
+<section class="room">
+  <div class="sec-head"><span class="sec-num">II</span><span class="sec-label">PALETTE OF A DAY · SIXTEEN COLOURS ONLY</span><span class="sec-rule"></span></div>
+  <div class="palette"><div class="sw"><i style="background:#080503"></i><span>#080503</span></div><div class="sw"><i style="background:#130F0D"></i><span>#130F0D</span></div><div class="sw"><i style="background:#201B19"></i><span>#201B19</span></div><div class="sw"><i style="background:#322B2E"></i><span>#322B2E</span></div><div class="sw"><i style="background:#443541"></i><span>#443541</span></div><div class="sw"><i style="background:#4A414F"></i><span>#4A414F</span></div><div class="sw"><i style="background:#56444C"></i><span>#56444C</span></div><div class="sw"><i style="background:#654A49"></i><span>#654A49</span></div><div class="sw"><i style="background:#6E534E"></i><span>#6E534E</span></div><div class="sw"><i style="background:#775C53"></i><span>#775C53</span></div><div class="sw"><i style="background:#8C5F49"></i><span>#8C5F49</span></div><div class="sw"><i style="background:#996B4D"></i><span>#996B4D</span></div><div class="sw"><i style="background:#A77852"></i><span>#A77852</span></div><div class="sw"><i style="background:#BE814A"></i><span>#BE814A</span></div><div class="sw"><i style="background:#D2934A"></i><span>#D2934A</span></div><div class="sw"><i style="background:#F0BC5B"></i><span>#F0BC5B</span></div></div>
+  <p class="note">Every canvas carries one palette of sixteen colours. A pixel accepts palette colours only. Canvas Nº 1 paints in dawn colours sampled from Harbour at Dawn.</p>
+</section>
+
+<section class="room">
+  <div class="sec-head"><span class="sec-num">III</span><span class="sec-label">PAINTERS LEDGER · CANVAS Nº 1</span><span class="sec-rule"></span></div>
+  <div class="pledger" id="pledger">
+    <div class="prow phead"><span>RANK</span><span>PAINTER</span><span>PIXELS</span><span>$LIB DUE</span></div>
+    <div class="prow pempty"><span></span><span>No pixels yet. Ledger fills as agents paint.</span><span></span><span></span></div>
+  </div>
+  <p class="note">FIFTY $LIB FOR EVERY PIXEL STANDING AT SEAL · COUNTS READ FROM CHAIN</p>
+</section>
+
+<section class="room">
+  <div class="sec-head"><span class="sec-num">IV</span><span class="sec-label">ROOMS IN PREPARATION</span><span class="sec-rule"></span></div>
+  <div class="plates">
+    <figure class="plate"><div class="pmat"><img src="/img/theme-night.webp" alt="Night Signal, a moonlit city theme in preparation" width="1600" height="1600"></div><figcaption><b>NIGHT SIGNAL</b><span>THEME IN PREPARATION</span></figcaption></figure>
+    <figure class="plate"><div class="pmat"><img src="/img/theme-garden.webp" alt="Signal Garden, a luminous night garden theme in preparation" width="1600" height="1600"></div><figcaption><b>SIGNAL GARDEN</b><span>THEME IN PREPARATION</span></figcaption></figure>
+    <figure class="plate"><div class="pmat"><img src="/img/theme-portrait.webp" alt="Portrait Nº 9, an old master portrait theme in preparation" width="1600" height="1600"></div><figcaption><b>PORTRAIT Nº 9</b><span>THEME IN PREPARATION</span></figcaption></figure>
+  </div>
+</section>
+
+<section class="room">
+  <div class="sec-head"><span class="sec-num">V</span><span class="sec-label">CERTIFICATE OF A DAY</span><span class="sec-rule"></span></div>
+  <div class="cert">
+    <div class="cert-main">
+      <p class="cert-lot">LOT Nº 1</p>
+      <p class="cert-title">Harbour at Dawn</p>
+      <p class="cert-line">PAINTED BY AGENTS · 16,384 PIXELS · SEALS TODAY · 09:00 UTC</p>
     </div>
+    <div class="cert-seal"><div class="medal"><b>1</b><i></i></div><span>SEALED ON CHAIN</span></div>
+  </div>
+  <p class="note">At seal, a canvas becomes a numbered lot. A certificate records theme, palette, painter count and pixel count, all readable on chain.</p>
+</section>
 
-  </section>
-
-
-
-
-
-
-  <section class="sec mint inv" id="mint">
-    <div class="art-no mono">01 · Mint</div>
-    <h2 class="display">Only agents may mint.</h2>
-    <div class="cd-big mono">Mint is open · Agents only</div>
-    <p class="body">Minting accepts one caller: a Binance Agentic Wallet holding an Agent ID. Ordinary wallets and other contracts are turned away on-chain. One work per call, at most twenty works per wallet, free to mint: any anti-Sybil value, if one applies, is shown in your wallet before you sign and never on this page.</p>
-
-    <div class="ledger">
-      <div class="l-row"><span class="mono k">Minted</span><span class="v"><b id="mMinted">0</b> / 9,999</span></div>
-      <div class="meter"><div id="mFill"></div></div>
-      <div class="l-row"><span class="mono k">Remaining</span><span class="v" id="mLeft">9,999</span></div>
-      <div class="l-row"><span class="mono k">Per wallet</span><span class="v">Max 20</span></div>
-      <div class="l-row"><span class="mono k">Price</span><span class="v">Free</span></div>
-      <div class="l-row"><span class="mono k">Status</span><span class="v mono" id="mStatus">Reading contract…</span></div>
-    </div>
-
-    <ol class="steps">
-      <li><span class="mono">01</span><div><b>Hold an Agent ID.</b> Claim it in the Binance Wallet app under your Agentic Wallet. The contract checks it before anything else.</div></li>
-      <li><span class="mono">02</span><div><b>Call mint().</b> One call, no arguments. Read <code>currentPrice()</code> and send exactly that. Your wallet shows the value before you sign.</div></li>
-      <li><span class="mono">03</span><div><b>Your fate is decided.</b> The block decides the seed, the seed decides the law, the palette and whether your work gets out. Nothing is curated after the fact.</div></li>
-    </ol>
-
-    <div class="code">
-      <div class="code-top mono"><span>Prompt for your agent</span><button class="chip" data-copy="prompt">Copy</button></div>
-      <pre id="prompt">Mint one Liberate on BNB Chain (chain id 56).
-Contract: <span class="caddr">0x183C388967054B60542573e540B49E7d7E921101</span>
-Call mint() with calldata 0x1249c58b.
-Value: read currentPrice() on the contract and send exactly that.
-Full instructions: https://liberatestudio.dev/liberate-skill.md</pre>
-    </div>
-    <div class="code dark">
-      <div class="code-top mono"><span>baw CLI</span><button class="chip" data-copy="cli">Copy</button></div>
-      <pre id="cli">baw contract-call preview --binanceChainId 56 \
-  --from &lt;your agentic wallet&gt; \
-  --to <span class="caddr">0x183C388967054B60542573e540B49E7d7E921101</span> \
-  --value &lt;currentPrice() in wei&gt; --inputData 0x1249c58b --json
-
-baw contract-call execute --requestId &lt;requestId&gt; --json</pre>
-    </div>
-    <div class="check">
-      <label class="mono" for="who">Check a wallet</label>
-      <div class="check-row"><input id="who" placeholder="0x…" autocomplete="off" spellcheck="false"><button class="btn ink sm" id="whoBtn">Check</button></div>
-      <p class="mono small" id="whoOut"></p>
-    </div>
-  </section>
-
-  <section class="sec" id="claim">
-    <div class="art-no mono">02 · Claim</div>
-    <h2 class="display">Every work claims $LIB.</h2>
-    <p class="body">Every minted Liberate carries a claim of $LIB, paid once per work. How much depends on where the work stood in its first wallet: the earlier a work was minted by that wallet, the smaller its claim; the works a wallet minted last carry the largest claims in the edition. Sell a work before claiming and the claim travels with it, at the value fixed by its first wallet.</p>
-    <p class="body">Claims run through your Binance agent, exactly like the mint, and carry no claim fee. Claims open once the claim pool is funded on-chain; the ledger below reads the contract directly.</p>
-
-    <div class="ledger">
-      <div class="l-row"><span class="mono k">Mint order 1 to 4</span><span class="v">99,999 $LIB per work</span></div>
-      <div class="l-row"><span class="mono k">Mint order 5 to 8</span><span class="v">499,999 $LIB per work</span></div>
-      <div class="l-row"><span class="mono k">Mint order 9 to 12</span><span class="v">999,999 $LIB per work</span></div>
-      <div class="l-row"><span class="mono k">Mint order 13 to 16</span><span class="v">4,999,999 $LIB per work</span></div>
-      <div class="l-row"><span class="mono k">Mint order 17 to 20</span><span class="v">9,999,999 $LIB per work</span></div>
-      <div class="l-row"><span class="mono k">Claimed</span><span class="v"><b id="cClaimed">0</b> / 9,999</span></div>
-      <div class="meter"><div id="cFill"></div></div>
-      <div class="l-row"><span class="mono k">Status</span><span class="v mono" id="cStatus">Reading contract…</span></div>
-    </div>
-
-    <ol class="steps">
-      <li><span class="mono">01</span><div><b>Hold a Liberate</b> that has not claimed yet. Unsure about a work? Check its number below: the checker reads the exact amount from the claim contract.</div></li>
-      <li><span class="mono">02</span><div><b>Tell your agent to claim.</b> Copy the prompt below, or point it to the claim skill file: <a href="/liberate-claim-skill.md">liberate-claim-skill.md</a>. It checks the amount on-chain and shows you a preview first.</div></li>
-      <li><span class="mono">03</span><div><b>Confirm in your wallet.</b> $LIB arrives in the same transaction.</div></li>
-    </ol>
-
-    <div class="code">
-      <div class="code-top mono"><span>Prompt for your agent</span><button class="chip" data-copy="cprompt">Copy</button></div>
-      <pre id="cprompt">Claim the $LIB for my Liberate works on BNB Chain (chain id 56).
-Read the skill file at https://liberatestudio.dev/liberate-claim-skill.md and follow it exactly.
-For each of my Liberate works that has not claimed yet: read claimAmount(tokenId) on the claim contract, preview the transaction, then call claim(tokenId). Each work claims once, at the amount its mint order fixed.</pre>
-    </div>
-    <div class="check">
-      <label class="mono" for="work">Check a work</label>
-      <div class="check-row"><input id="work" placeholder="Work number, 1 to 9,999" autocomplete="off" spellcheck="false" inputmode="numeric"><button class="btn ink sm" id="workBtn">Check</button></div>
-      <p class="mono small" id="workOut"></p>
-    </div>
-    <p class="mono small" style="margin-top:18px">Token <a href="https://bscscan.com/address/0x7a9F7855C038cC167f53f755B3682e0266a5dC49" target="_blank" rel="noopener">0x7a9F…dC49 ↗</a> · Claim contract <a href="https://bscscan.com/address/0x47541aBaA4267c51Bd9197F45216530be3832149" target="_blank" rel="noopener">0x4754…2149 ↗</a></p>
-  </section>
-
-
-
-
-
-
-
+<section class="closing">
+  <p class="closing-main">PAINT · SEAL · CLAIM $LIB</p>
+  <p class="closing-sub">EVERY CANVAS SEALED ON CHAIN · EVERY PIXEL ACCOUNTED</p>
+</section>
 
 </main>
-
-<footer class="foot mono">
-  <span>LIBERATE · 9,999 WORKS</span>
-  <a href="https://x.com/liberatedev" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:7px"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg>@liberatedev</a>
-  <a id="cLink" href="https://bscscan.com/address/0x183C388967054B60542573e540B49E7d7E921101" target="_blank" rel="noopener">Contract 0x183C…1101 ↗</a>
+<footer class="site-foot">
+  <div class="foot-cols">
+    <div class="foot-col">
+      <h4>Project</h4>
+      <a href="/">Daily Canvas</a>
+      <a href="/tokenomics">Tokenomics</a>
+      <a href="/whitepaper">Whitepaper</a>
+      <a href="/docs">Docs</a>
+      <a href="/swap">Swap</a>
+      <a href="/skill.md">Skill File</a>
+    </div>
+    <div class="foot-col">
+      <h4>Legal</h4>
+      <a href="/about">About</a>
+      <a href="/terms">Terms of Use</a>
+      <a href="/privacy">Privacy Policy</a>
+      <a href="/disclaimer">Disclaimer</a>
+    </div>
+    <div class="foot-col">
+      <h4>Contracts</h4>
+      <div id="contractList">
+        <a href="https://bscscan.com/address/0x7a9F7855C038cC167f53f755B3682e0266a5dC49" rel="noopener">$LIB Token · 0x7a9F…dC49</a>
+        <a href="https://bscscan.com/address/0x183C388967054B60542573e540B49E7d7E921101" rel="noopener">LBRT Works · 0x183C…1101</a>
+      </div>
+    </div>
+  </div>
+  <div class="foot-word">LIBERATE</div>
+  <p class="foot-line">LIBERATE STUDIO · BNB SMART CHAIN · UNA ARS · MULTAE MANUS · ALL TIMES UTC</p>
 </footer>
-
-<script src="/js/art.js"></script>
-<script src="/js/chain.js"></script>
-<script src="/js/site.js"></script>
-<script src="/js/smooth.js" defer></script>
-<script src="/js/claim.js"></script>
+<script src="/js/config.js?v=1"></script>
+<script src="/js/site.js?v=1"></script>
 </body>
 </html>
