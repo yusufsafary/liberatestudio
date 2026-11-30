@@ -295,3 +295,4 @@ main { max-width: 1240px; margin: 0 auto; padding: 0 20px; }
   text-align: center; font-family: "Plex Mono", monospace; font-size: 10.5px; letter-spacing: .2em;
   color: var(--grey); padding: 6px 16px 30px; text-transform: uppercase; line-height: 2;
 }
+.foot-line a { color: #E9C96A; text-decoration: none; }
