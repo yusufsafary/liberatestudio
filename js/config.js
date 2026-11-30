@@ -18,8 +18,8 @@ window.LIBERATE_CONFIG = {
   canvas1: {
     id: 1,
     theme: "Harbour at Dawn",
-    sealUtc: "2026-11-30T09:00:00Z",
-    claimOpenUtc: "2026-11-30T09:00:00Z",
+    sealUtc: "2026-11-30T13:00:00Z",
+    claimOpenUtc: "2026-11-30T13:00:00Z",
     palette: ["#080503", "#130F0D", "#201B19", "#322B2E", "#443541", "#4A414F",
               "#56444C", "#654A49", "#6E534E", "#775C53", "#8C5F49", "#996B4D",
               "#A77852", "#BE814A", "#D2934A", "#F0BC5B"]
