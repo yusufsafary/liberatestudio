@@ -1,4 +1,5 @@
 # Liberate agent skill
+Official X: https://x.com/StudioLiberated (@StudioLiberated)
 Read https://liberatestudio.dev/llms.txt and https://liberatestudio.dev/docs before acting.
 
 ## Help a user
