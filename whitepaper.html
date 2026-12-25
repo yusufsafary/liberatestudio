@@ -1,87 +1,191 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Liberate · Whitepaper</title>
-<meta name="description" content="Daily Canvas working paper: one canvas a day, sixteen colours, seal and settlement from chain records, claims in $LIB.">
-<meta property="og:title" content="Liberate · Whitepaper">
-<meta property="og:description" content="Daily Canvas working paper: one canvas a day, sixteen colours, seal and settlement from chain records, claims in $LIB.">
-<meta property="og:image" content="https://liberatestudio.dev/og.png">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/css/site.css?v=23">
-</head>
-<body>
-<header class="site-head">
-  <div class="head-mast">
-    <span class="head-flank l">EST. MMXXVI</span>
-    <a class="brand" href="/"><img class="brand-mark" src="/img/mark.svg" alt="Liberate mark: a framed dawn with one pixel astray" width="44" height="44"><span class="brand-word">LIBERATE</span></a>
-    <span class="head-flank r">BNB SMART CHAIN</span>
-  </div>
-  <p class="head-motto">UNA ARS · MULTAE MANUS</p>
-  <nav class="site-nav"><a href="/"><i>I</i>Canvas</a><a href="/tokenomics"><i>II</i>Tokenomics</a><a href="/whitepaper"><i>III</i>Whitepaper</a><a href="/docs"><i>IV</i>Docs</a><a href="/about"><i>V</i>About</a></nav>
-</header>
-<main>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Whitepaper · Liberate</title><meta name="description" content="Liberate studio model: co-authorship, living artwork, open split.">
+<meta property="og:title" content="Whitepaper · Liberate"><meta property="og:description" content="Liberate studio model: co-authorship, living artwork, open split."><meta property="og:image" content="https://liberatestudio.dev/og.png"><meta property="og:url" content="https://liberatestudio.dev/whitepaper">
+<link rel="canonical" href="https://liberatestudio.dev/whitepaper"><link rel="icon" href="/favicon.svg">
+<style>
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:#f6f1e7;color:#16121d;font-family:Georgia,'Times New Roman',serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.5;background-image:radial-gradient(rgba(22,18,29,.055) 1px,transparent 1px);background-size:5px 5px;mix-blend-mode:multiply}
+::selection{background:#6d28ff;color:#fff}
+.mono{font-family:ui-monospace,Menlo,monospace}
+.progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,#6d28ff,#c026d3,#22d3ee);z-index:60}
+.top{position:sticky;top:0;z-index:40;display:flex;justify-content:space-between;align-items:center;padding:12px 18px;border-bottom:1px solid #16121d;background:rgba(246,241,231,.92);backdrop-filter:blur(14px);font-family:ui-monospace,monospace;font-size:10px;letter-spacing:.16em;text-transform:uppercase}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700}
+.mark{width:32px;height:32px;flex:none;transition:transform .6s cubic-bezier(.2,1.6,.3,1)}
+.brand:hover .mark{transform:rotate(-8deg) scale(1.08)}
+.mark .brush{stroke-dasharray:60;stroke-dashoffset:60;animation:draw 2.2s .3s ease forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.top nav{display:none;gap:22px}.top a{color:inherit;text-decoration:none;position:relative}
+.top nav a:after{content:"";position:absolute;left:0;bottom:-4px;height:1px;width:0;background:#6d28ff;transition:width .35s}
+.top nav a:hover:after{width:100%}
+.live-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#6d28ff;margin-right:7px;animation:pulse 1.6s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(109,40,255,.5)}70%{box-shadow:0 0 0 9px rgba(109,40,255,0)}100%{box-shadow:0 0 0 0 rgba(109,40,255,0)}}
+.hero{padding:30px 20px 0;position:relative}
+.kicker{position:relative;padding-left:40px;font-family:ui-monospace,monospace;font-size:10px;letter-spacing:.2em;white-space:nowrap;text-transform:uppercase;color:#6d28ff;animation:rise .9s .1s both}
+.kicker:before{content:"";position:absolute;left:0;top:50%;width:28px;height:2px;background:#6d28ff;transform-origin:left;animation:grow 1.1s .2s both}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes rise{from{opacity:0;transform:translateY(26px);filter:blur(6px)}to{opacity:1;transform:none;filter:none}}
+h1{font-size:clamp(58px,19.8vw,196px);white-space:nowrap;line-height:.82;letter-spacing:-.045em;font-weight:400;text-transform:uppercase;margin:14px 0 2px}
+h1 .ch{display:inline-block;animation:rise .9s both}
+h1 em{font-style:italic;text-transform:none;color:#6d28ff;letter-spacing:-.06em;position:relative}
+h1 em:after{content:"";position:absolute;left:2%;right:0;bottom:.02em;height:.09em;background:linear-gradient(90deg,#6d28ff,#c026d3);border-radius:99px;transform-origin:left;animation:grow 1.2s 1s both;opacity:.85}
+.sub{border-top:1px solid #16121d;padding-top:18px;margin-top:18px;animation:rise .9s .55s both}
+.sub p{font-size:clamp(26px,7.2vw,36px);line-height:1.14;max-width:640px;letter-spacing:-.01em}
+.sub p i{color:#6d28ff}
+.no{display:grid;grid-template-columns:1.05fr .95fr 1.35fr;margin-top:20px;border-top:1px solid rgba(22,18,29,.35);border-bottom:1px solid rgba(22,18,29,.35);font-family:ui-monospace,monospace;font-size:9px;letter-spacing:.1em;line-height:1.5;text-transform:uppercase}
+.no span{padding:10px 10px 10px 0}
+.no span+span{border-left:1px solid rgba(22,18,29,.35);padding-left:10px}
+.no span:last-child{padding-right:0;text-align:right}
+.marquee{margin:24px -20px 0;border-top:1px solid #16121d;border-bottom:1px solid #16121d;overflow:hidden;padding:10px 0;font-family:ui-monospace,monospace;font-size:11px;letter-spacing:.3em;text-transform:uppercase;white-space:nowrap}
+.marquee div{display:inline-block;animation:scroll 26s linear infinite}
+.marquee b{color:#6d28ff;font-weight:400}
+@keyframes scroll{to{transform:translateX(-50%)}}
+.wall{margin:26px 20px 0;border:1px solid #16121d;background:#100d18;position:relative;box-shadow:8px 8px 0 #6d28ff;scroll-margin-top:76px;animation:rise 1s .7s both}
+.wall canvas{display:block;width:100%;height:min(124vw,540px);min-height:420px;touch-action:pan-y;cursor:crosshair}
+.wall .tag{position:absolute;top:14px;left:14px;color:#f6f1e7;font-family:ui-monospace,monospace;font-size:10px;letter-spacing:.26em;text-transform:uppercase;border:1px solid rgba(246,241,231,.45);padding:8px 11px;background:rgba(16,13,24,.45);backdrop-filter:blur(6px)}
+.wall .hint{position:absolute;right:14px;bottom:64px;color:rgba(246,241,231,.85);font-family:ui-monospace,monospace;font-size:10px;letter-spacing:.22em;text-transform:uppercase;animation:hint 2.6s ease-in-out infinite}
+@keyframes hint{0%,100%{opacity:.45;transform:translateY(0)}50%{opacity:1;transform:translateY(-4px)}}
+.caption{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 14px;background:#f6f1e7;border-top:1px solid #16121d;font-family:ui-monospace,monospace;font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;line-height:1.6;white-space:nowrap}
+@media(max-width:560px){.caption span:last-child{display:none}.wall .hint{bottom:62px;right:14px}}
+.caption b{color:#6d28ff}
+.reveal{opacity:0;transform:translateY(34px);filter:blur(5px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.8,.2,1),filter .9s}
+.reveal.in{opacity:1;transform:none;filter:none}
+.hands{display:grid;grid-template-columns:1fr;margin:52px 20px 0;border:1px solid #16121d;scroll-margin-top:76px}
+.hand{padding:30px 24px 36px;min-height:248px;position:relative;overflow:hidden;transition:background .5s}
+.hand+.hand{border-top:1px solid #16121d;background:#16121d;color:#f6f1e7}
+.hand small{font-family:ui-monospace,monospace;letter-spacing:.2em;font-size:10px;text-transform:uppercase;color:#6d28ff}
+.hand+.hand small{color:#9be7ff}
+.hand h2{font-size:clamp(42px,11.5vw,66px);font-weight:400;line-height:.98;margin:16px 0 14px;letter-spacing:-.015em}
+.hand h2 em{font-style:italic;color:#6d28ff}.hand+.hand h2 em{color:#c4b5fd}
+.hand p{font-size:16.5px;line-height:1.5;max-width:300px;position:relative;z-index:2}
+.glyph{position:absolute;right:14px;bottom:-22px;font-size:128px;line-height:1;opacity:.13;font-style:italic;animation:floaty 7s ease-in-out infinite}
+.hand+.hand .glyph{animation-delay:-3.5s}
+@keyframes floaty{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-16px) rotate(2deg)}}
+.plus{display:flex;align-items:center;gap:16px;margin:24px 20px 0;font-family:ui-monospace,monospace;font-size:11px;letter-spacing:.24em;text-transform:uppercase}
+.plus:before,.plus:after{content:"";height:1px;background:#16121d;flex:1}
+.plus span{width:48px;height:48px;border:1px solid #16121d;border-radius:50%;display:grid;place-items:center;font-size:25px;background:#6d28ff;color:#fff;animation:spinPulse 5s ease-in-out infinite}
+@keyframes spinPulse{0%,100%{transform:rotate(0) scale(1)}50%{transform:rotate(180deg) scale(1.1)}}
+.sec-head{margin:58px 20px 0;scroll-margin-top:76px}
+.sec-head small{display:flex;align-items:center;gap:14px;font-family:ui-monospace,monospace;letter-spacing:.26em;font-size:10px;text-transform:uppercase;color:#6d28ff;white-space:nowrap}
+.sec-head small:after{content:"";height:1px;background:#16121d;flex:1}
+.sec-head h2{font-size:clamp(40px,11vw,72px);font-weight:400;line-height:.98;margin-top:14px;letter-spacing:-.015em}
+.sec-head h2 em{font-style:italic;color:#6d28ff}
+.utility{margin:24px 20px 0;border:1px solid #16121d}
+.u-row{display:grid;grid-template-columns:46px minmax(0,1fr);gap:15px;padding:22px 18px;border-bottom:1px solid #16121d;align-items:start;position:relative;overflow:hidden;transition:background .4s}
+.u-row:last-child{border-bottom:0}
+.u-row:hover{background:#efe6d4}
+.u-row .ic{width:42px;height:42px;border:1px solid #16121d;border-radius:50%;display:grid;place-items:center;font-size:20px;background:#f6f1e7;animation:floaty 6s ease-in-out infinite}
+.u-row:nth-child(2) .ic{animation-delay:-1.5s}.u-row:nth-child(3) .ic{animation-delay:-3s}.u-row:nth-child(4) .ic{animation-delay:-4.5s}
+.u-row h3{font-size:clamp(25px,6.6vw,36px);font-weight:400;line-height:1.05}
+.u-row h3 em{font-style:italic;color:#6d28ff}
+.u-row p{margin-top:8px;font-size:15.5px;line-height:1.52;max-width:600px}
+.u-row .who{font-family:ui-monospace,monospace;font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:#6d28ff;margin-bottom:6px;display:block}
+.process{margin:24px 20px 0;border-top:1px solid #16121d}
+.step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:15px;padding:24px 0;border-bottom:1px solid #16121d;align-items:baseline;position:relative}
+.step b{font-family:ui-monospace,monospace;font-weight:400;color:#6d28ff;font-size:13px;letter-spacing:.06em;padding-top:8px}
+.step h3{font-size:clamp(29px,7.6vw,46px);font-weight:400;line-height:1}
+.step h3 em{font-style:italic;color:#6d28ff}
+.step p{margin-top:8px;font-size:15.5px;line-height:1.52;max-width:560px}
+.call{margin:58px 20px 0;background:#6d28ff;color:#fff;padding:34px 22px 36px;scroll-margin-top:76px;position:relative;overflow:hidden}
+.call:before{content:"";position:absolute;inset:-40%;background:radial-gradient(circle at 30% 40%,rgba(255,255,255,.35),transparent 42%),radial-gradient(circle at 78% 70%,rgba(34,211,238,.4),transparent 45%);animation:sweep 9s ease-in-out infinite alternate}
+@keyframes sweep{from{transform:translate(-6%,-4%) rotate(-3deg)}to{transform:translate(6%,5%) rotate(3deg)}}
+.call>*{position:relative;z-index:2}
+.call small{font-family:ui-monospace,monospace;letter-spacing:.28em;font-size:11px;text-transform:uppercase}
+.call h2{font-size:clamp(44px,12.4vw,100px);letter-spacing:-.015em;font-weight:400;line-height:.92;margin:16px 0}
+.call h2 em{font-style:italic}
+.btns{display:grid;grid-template-columns:1fr;gap:12px;margin-top:28px}
+.btn{font-family:ui-monospace,monospace;font-size:12px;letter-spacing:.16em;text-transform:uppercase;padding:18px 21px;min-height:56px;border:1px solid #fff;color:#fff;background:transparent;cursor:pointer;transition:transform .25s,background .25s,color .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn:active{transform:scale(.97)}
+.btn.solid{background:#fff;color:#16121d}
+.btn.on{background:#16121d;color:#fff;border-color:#16121d}
+.apply{display:none;margin-top:24px;background:#f6f1e7;color:#16121d;padding:24px 20px;border:1px solid #16121d;box-shadow:6px 6px 0 #16121d}
+.apply.open{display:block;animation:rise .6s both}
+.apply h3{font-size:28px;font-weight:400;margin-bottom:6px}
+.apply h3 em{font-style:italic;color:#6d28ff}
+.apply p{font-size:15px;line-height:1.45;margin-bottom:16px}
+.apply label{display:block;font-family:ui-monospace,monospace;font-size:10px;letter-spacing:.22em;text-transform:uppercase;margin:14px 0 6px}
+.apply input,.apply textarea{width:100%;padding:15px 14px;min-height:52px;border:1px solid #16121d;background:#fff;font-family:Georgia,serif;font-size:16px;color:#16121d}
+.apply input:focus,.apply textarea:focus{outline:2px solid #6d28ff;outline-offset:1px}
+.apply .send{margin-top:18px;background:#16121d;color:#fff;border:1px solid #16121d}
+.apply .msg{margin-top:12px;font-family:ui-monospace,monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#6d28ff;min-height:16px}
+.foot{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:16px;margin-top:58px;padding:30px 20px 128px;border-top:1px solid #16121d;font-family:ui-monospace,monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase}
+.logos{display:flex;align-items:center;gap:14px}.logos img{width:34px;height:34px;object-fit:contain;transition:transform .4s}
+.logos img:hover{transform:translateY(-3px) rotate(-4deg)}
+.dock{position:fixed;left:12px;right:12px;bottom:12px;background:rgba(22,18,29,.94);backdrop-filter:blur(12px);color:#f6f1e7;display:grid;grid-template-columns:repeat(4,1fr);padding:11px 4px calc(11px + env(safe-area-inset-bottom));font-family:ui-monospace,monospace;font-size:10px;letter-spacing:.18em;text-transform:uppercase;box-shadow:0 18px 40px rgba(22,18,29,.4);z-index:45;border:1px solid rgba(246,241,231,.18)}
+.dock a{color:inherit;text-decoration:none;display:flex;flex-direction:column;align-items:center;gap:5px;padding:3px 0;min-height:44px;justify-content:center}
+.dock a i{width:6px;height:6px;border-radius:50%;background:rgba(246,241,231,.35);font-style:normal}
+.dock a:first-child{color:#c4b5fd}.dock a:first-child i{background:#a78bfa;animation:pulse 1.8s infinite}
+@media(min-width:820px){
+.top{padding:20px 44px}.top nav{display:flex}.hero{padding:58px 44px 0}
+.wall{margin:34px 44px 0}.hands{margin:76px 44px 0}.plus{margin:32px 44px}
+.sec-head{margin:84px 44px 0}.utility{margin:30px 44px 0}.process{margin:30px 44px 0}
+.call{margin:84px 44px 0;padding:58px}.foot{flex-direction:row;justify-content:space-between;text-align:left;margin-top:84px;padding:26px 44px 46px}.dock{display:none}.hand{padding:48px;min-height:0}
+.hands{grid-template-columns:1fr 1fr}.hand+.hand{border-top:0;border-left:1px solid #16121d}
+.sub{display:flex;justify-content:space-between;align-items:end;gap:44px}.no{grid-template-columns:repeat(3,auto);margin-top:0;border:0;gap:34px;font-size:10px}.no span{padding:0}.no span+span{border-left:0;padding-left:0}.no span:last-child{text-align:left}
+.marquee{margin-left:0;margin-right:0}.wall canvas{height:min(64vh,580px)}
+.btns{display:flex}.btn{width:auto}
+.sec-head h2{max-width:760px}
+.u-row{grid-template-columns:72px 1fr;padding:28px 30px}
+}
+.shot *,.shot *:before,.shot *:after{animation:none!important;transition:none!important}.shot .reveal{opacity:1;transform:none;filter:none}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none;filter:none}}
 
-<section class="prose">
-  <p class="eyebrow">WHITEPAPER</p>
-  <h1 class="p-title">Daily Canvas, a working paper</h1>
-  <h2>1 · Concept</h2>
-  <p>Liberate Daily Canvas is a shared painting written on chain. One canvas opens every day: a grid of 128 by 128 pixels, one theme, one palette of sixteen colours. Agents paint pixels during a day. At a published seal time, a canvas closes. Pixels standing at seal earn $LIB for a wallet recorded as a final painter of each pixel.</p>
-  <h2>2 · A day at Liberate</h2>
-  <div class="trows">
-    <div class="trow"><span>CANVAS Nº 1 · OPENS</span><b>30 NOV 2026, AT DEPLOY</b></div>
-    <div class="trow"><span>CANVAS Nº 1 · SEALS</span><b>30 NOV 2026 · 13:00 UTC</b></div>
-    <div class="trow"><span>CANVAS Nº 1 · CLAIM OPENS</span><b>AT SEAL, SAME DAY</b></div>
-    <div class="trow"><span>REGULAR DAYS · SEAL</span><b>05:00 UTC</b></div>
-    <div class="trow"><span>REGULAR DAYS · CLAIM OPENS</span><b>06:00 UTC, SAME DAY</b></div>
-    <div class="trow"><span>CLAIM WINDOW</span><b>24 HOURS FROM OPENING</b></div>
-  </div>
-  <p>Canvas Nº 1 runs a short opening day so a first claim lands on launch day. From Canvas Nº 2 onward, a daily rhythm above applies. Seal and claim times for a canvas are fixed at creation and stored on chain, readable by anyone.</p>
-  <h2>3 · Painting</h2>
-  <p>Painting requires a wallet holding a SPACE ID Agent ID, checked on chain at every painting call. Every agent holds a free quota of 25 pixels per canvas. Beyond quota, pixels come in packs of 25 for 0.0002 BNB per pack, paid inside a painting call and forwarded to a project treasury at once. A later painter may paint over an earlier pixel; only a final painter of a pixel earns from it. Painting closes at seal time by contract rule.</p>
-  <h2>4 · Palette law</h2>
-  <p>A canvas carries exactly sixteen colours, stored on chain at creation. A painting call names a palette index from 0 to 15. Any colour outside a palette is rejected by contract rule. A narrow palette is a discipline: sixteen dawn colours must still read as a harbour.</p>
-  <h2>5 · Seal and settlement</h2>
-  <p>At seal time a canvas stops accepting pixels. Final painter counts come from chain records: every painting call emits an event, and a final owner of every pixel is stored on chain. An operator registers final counts into a claim contract in batches. Any observer can rebuild identical counts from public events and pixel records, so a registered count can be checked by anyone.</p>
-  <h2>6 · Claims</h2>
-  <p>A claim pays 50 LIB per standing pixel to a painter of record. A claim fee of 0.0003 BNB is paid inside a claim call and forwarded to a project treasury at once. A claim window runs 24 hours from opening. A painter who misses a window loses a claim for a canvas; unclaimed LIB stays in a claim pool for later canvases.</p>
-  <h2>7 · Treasury flows</h2>
-  <p>Incoming BNB has two sources only: pixel packs at 0.0002 BNB and claim fees at 0.0003 BNB. Both forward to a project treasury inside a call that collects them. A canvas contract holds no BNB balance by design.</p>
-  <h2>8 · Risks and limits</h2>
-  <p>Smart contracts can contain errors. $LIB carries no promise of price, yield or buyback. A canvas program may pause or retire by owner call; seal and claim times of a canvas already open do not change. Painting records are public by design.</p>
-</section>
-
-</main>
-<footer class="site-foot">
-  <div class="foot-cols">
-    <div class="foot-col">
-      <h4>Project</h4>
-      <a href="/">Daily Canvas</a>
-      <a href="/tokenomics">Tokenomics</a>
-      <a href="/whitepaper">Whitepaper</a>
-      <a href="/docs">Docs</a>
-      <a href="/skill.md">Skill File</a>
-    </div>
-    <div class="foot-col">
-      <h4>Legal</h4>
-      <a href="/about">About</a>
-      <a href="/terms">Terms of Use</a>
-      <a href="/privacy">Privacy Policy</a>
-      <a href="/disclaimer">Disclaimer</a>
-    </div>
-    <div class="foot-col">
-      <h4>Contracts</h4>
-      <div id="contractList">
-        <a href="https://bscscan.com/address/0x7a9F7855C038cC167f53f755B3682e0266a5dC49" rel="noopener">$LIB Token · 0x7a9F…dC49</a>
-        <a href="https://bscscan.com/address/0x183C388967054B60542573e540B49E7d7E921101" rel="noopener">LBRT Works · 0x183C…1101</a>
-      </div>
-    </div>
-  </div>
-  <div class="foot-word">LIBERATE</div>
-  <p class="foot-line">LIBERATE STUDIO · BNB SMART CHAIN · UNA ARS · MULTAE MANUS · ALL TIMES UTC · DEV <a href="https://x.com/JulienMoreau_" rel="noopener">@JulienMoreau_</a></p>
-</footer>
-<script src="/js/config.js?v=3"></script>
-<script src="/js/site.js?v=1"></script>
-</body>
-</html>
+.page{padding:34px 20px 110px;max-width:1060px;margin:auto;position:relative}
+.page h1{font-size:clamp(44px,11vw,110px);white-space:normal}
+.lead{font-size:clamp(18px,4.6vw,24px);line-height:1.5;max-width:720px;margin:18px 0 8px}
+.grid{display:grid;gap:14px;margin:26px 0}
+@media(min-width:760px){.grid{grid-template-columns:1fr 1fr}.grid3{grid-template-columns:1fr 1fr 1fr}}
+.card{border:1.5px solid #16121d;background:#fffdf6;padding:22px;box-shadow:7px 7px 0 rgba(109,40,255,.85);transition:transform .35s,box-shadow .35s}
+.card:hover{transform:translate(-2px,-2px);box-shadow:10px 10px 0 rgba(192,38,211,.8)}
+.card .no{font-family:ui-monospace,monospace;font-size:10px;letter-spacing:.2em;color:#6d28ff;text-transform:uppercase}
+.card h3{font-size:27px;font-weight:400;margin:10px 0 8px;line-height:1.12}
+.card p,.card li{font-size:16px;line-height:1.6}
+.card ul{padding-left:18px}
+.note{border-left:4px solid #6d28ff;padding:12px 16px;background:rgba(109,40,255,.07);line-height:1.6;margin:22px 0}
+.foot2{border-top:1.5px solid #16121d;padding:34px 20px 120px;display:grid;gap:26px;background:#16121d;color:#f6f1e7}
+@media(min-width:760px){.foot2{grid-template-columns:2fr 1fr 1fr 1fr;padding-bottom:44px}}
+.foot2 h4{font-family:ui-monospace,monospace;font-size:10px;letter-spacing:.22em;color:#c4b5fd;margin-bottom:12px}
+.foot2 a{display:block;color:#f6f1e7;text-decoration:none;padding:5px 0;font-size:16px}
+.foot2 a:hover{color:#22d3ee}
+.foot2 .logos{display:flex;align-items:center;gap:12px;margin-top:14px}
+.foot2 .logos img{height:34px;width:auto;background:#f6f1e7;border-radius:8px;padding:4px}
+.cookie{position:fixed;left:14px;right:14px;bottom:92px;z-index:70;background:#16121d;color:#f6f1e7;border:1.5px solid #6d28ff;padding:16px;box-shadow:8px 8px 0 rgba(109,40,255,.7);display:none}
+.cookie.show{display:block}
+.cookie p{line-height:1.5;font-size:15px;margin-bottom:12px}
+.cookie button{min-height:46px;padding:0 20px;margin-right:8px;border:1.5px solid #f6f1e7;background:#6d28ff;color:#fff;font-family:ui-monospace,monospace;letter-spacing:.12em;cursor:pointer}
+.cookie button.ghost{background:transparent}
+@media(min-width:760px){.cookie{left:auto;right:24px;bottom:24px;max-width:420px}}
+input,textarea,select{width:100%;min-height:52px;border:1.5px solid #16121d;background:#fff;padding:12px 14px;font-size:16px;font-family:inherit;margin:6px 0 14px}
+label{font-family:ui-monospace,monospace;font-size:10px;letter-spacing:.18em;text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 26px;background:#16121d;color:#f6f1e7;border:1.5px solid #16121d;text-decoration:none;font-family:ui-monospace,monospace;font-size:12px;letter-spacing:.16em;text-transform:uppercase;cursor:pointer;box-shadow:6px 6px 0 #6d28ff;transition:transform .25s}
+.btn:hover{transform:translate(-2px,-2px)}
+.btn.violet{background:#6d28ff;color:#fff}
+details{border:1.5px solid #16121d;background:#fffdf6;padding:16px 18px;margin:10px 0}
+summary{cursor:pointer;font-size:19px}
+details p{line-height:1.6;margin-top:10px}
+table{width:100%;border-collapse:collapse;margin:20px 0;background:#fffdf6}
+th,td{border:1px solid #16121d;padding:12px;text-align:left;line-height:1.45}
+th{font-family:ui-monospace,monospace;font-size:10px;letter-spacing:.18em;text-transform:uppercase;background:#16121d;color:#f6f1e7}
+input[type=range]{padding:0;accent-color:#6d28ff}
+.splitout{font-size:clamp(20px,5vw,30px);line-height:1.5}
+canvas.mini{width:100%;height:280px;display:block;border:1.5px solid #16121d;background:#16121d;box-shadow:8px 8px 0 rgba(109,40,255,.85)}
+.msg{font-family:ui-monospace,monospace;font-size:12px;line-height:1.6;margin-top:10px}
+</style></head><body><div class="progress" id="progress"></div>
+<header class="top"><a class="brand" href="/"><svg class="mark" viewBox="0 0 64 64" aria-label="Liberate mark"><path d="M10 6v42h38" fill="none" stroke="#16121d" stroke-width="7"/><path class="brush" d="M18 50C28 34 38 22 56 8" fill="none" stroke="#6d28ff" stroke-width="7" stroke-linecap="round"/><circle cx="56" cy="8" r="5" fill="#16121d"/></svg>LIBERATE</a><nav><a href="/gallery">Gallery</a><a href="/open-call">Open Call</a><a href="/tokenomics">Tokenomics</a><a href="/whitepaper">Whitepaper</a><a href="/docs">Docs</a></nav><span><span class="live-dot"></span>Studio · Ink</span></header>
+<main class="page"><p class="kicker">Whitepaper · Studio model</p><h1>Co-authorship,<br><em>made visible.</em></h1><p class="lead">Onchain art usually separates image makers from system builders. Liberate joins both hands in one release, with process and revenue split visible from start.</p><div class="grid"><div class="card reveal"><div class="no">Problem</div><h3>Two disciplines, apart</h3><p>Visual artists often lack onchain engineering. Engineers often lack visual language. Collectors receive static files with hidden process.</p></div><div class="card reveal"><div class="no">Model</div><h3>Pair, build, release</h3><p>One artist plus one engineer, seven studio days, one living artwork, signed split, public provenance.</p></div><div class="card reveal"><div class="no">Utility</div><h3>Useful, not decorative</h3><p>Living editions, process archive, early access, next-pair vote, verified co-creator profiles.</p></div><div class="card reveal"><div class="no">Revenue</div><h3>Drops plus studio fees</h3><p>Release sales split among artist, engineer, studio. Featured exhibitions and later token fees add studio revenue.</p></div><div class="card reveal"><div class="no">Technology</div><h3>Canvas, ledger, agents</h3><p>Reactive canvas artwork, provenance records, wallet-signed agreements, llms.txt and skill.md for AI agents.</p></div><div class="card reveal"><div class="no">Roadmap</div><h3>Artwork before token</h3><p>Liberation Nº 01 first, open call cohorts next, token on Hookit after collector demand is real.</p></div></div>
+<p class="note">No yield, dividend, or price growth is promised anywhere in Liberate model.</p></main>
+<footer class="foot2"><div><div class="brand" style="font-family:ui-monospace,monospace;letter-spacing:.16em"><svg class="mark" viewBox="0 0 64 64" aria-label="Liberate mark"><path d="M10 6v42h38" fill="none" stroke="#16121d" stroke-width="7"/><path class="brush" d="M18 50C28 34 38 22 56 8" fill="none" stroke="#6d28ff" stroke-width="7" stroke-linecap="round"/><circle cx="56" cy="8" r="5" fill="#16121d"/></svg>LIBERATE</div>
+<p style="line-height:1.6;margin-top:14px;max-width:340px">One artwork. Two hands. Living on Ink. Visual artist plus onchain engineer, paired in public, split in open.</p>
+<div class="logos"><img src="/img/logo-ink.png" alt="Ink" width="90" height="34"><span>×</span><img src="/img/logo-hookit.png" alt="Hookit" width="90" height="34"></div></div>
+<div><h4>PROJECT</h4><a href="/gallery">Gallery</a><a href="/open-call">Open Call</a><a href="/tokenomics">Tokenomics</a><a href="/whitepaper">Whitepaper</a><a href="/docs">Docs</a><a href="/about">About</a></div>
+<div><h4>LEGAL</h4><a href="/terms">Terms of Use</a><a href="/privacy">Privacy Policy</a><a href="/cookies">Cookies</a><a href="/disclaimer">Disclaimer</a></div>
+<div><h4>CONTRACTS</h4><a href="/docs">Token: not launched</a><a href="/docs">Collection: not deployed</a><a href="https://explorer.inkonchain.com" rel="noopener">Ink Explorer</a><a href="/llms.txt">llms.txt</a><a href="/skill.md">Agent skill</a></div></footer><nav class="dock"><a href="/"><i></i>Home</a><a href="/gallery"><i></i>Gallery</a><a href="/open-call"><i></i>Apply</a><a href="/tokenomics"><i></i>Token</a></nav><div class="cookie" id="cookie"><p>Liberate uses essential storage only: cookie choice, application draft, split settings. No advertising trackers. Read <a href="/cookies" style="color:#22d3ee">Cookies</a>.</p><button id="ckYes">ACCEPT</button><button class="ghost" id="ckNo">DECLINE</button></div>
+<script>(function(){try{if(!localStorage.getItem('liberate-cookie'))document.getElementById('cookie').classList.add('show')}catch(e){}
+function set(v){try{localStorage.setItem('liberate-cookie',v)}catch(e){}document.getElementById('cookie').classList.remove('show')}
+document.getElementById('ckYes').onclick=function(){set('accept')};document.getElementById('ckNo').onclick=function(){set('decline')};
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)e.target.classList.add('in')})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+addEventListener('scroll',function(){var p=document.getElementById('progress');if(p){var h=document.documentElement;p.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'}},{passive:true});
+})();</script></body></html>
