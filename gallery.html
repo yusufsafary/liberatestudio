@@ -173,7 +173,7 @@ input[type=range]{padding:0;accent-color:#6d28ff}
 .splitout{font-size:clamp(20px,5vw,30px);line-height:1.5}
 canvas.mini{width:100%;height:280px;display:block;border:1.5px solid #16121d;background:#16121d;box-shadow:8px 8px 0 rgba(109,40,255,.85)}
 .msg{font-family:ui-monospace,monospace;font-size:12px;line-height:1.6;margin-top:10px}
-</style></head><body><div class="progress" id="progress"></div>
+</style><link rel="stylesheet" href="/assets/liberate-v2.css"></head><body><div class="progress" id="progress"></div>
 <header class="top"><a class="brand" href="/"><svg class="mark" viewBox="0 0 64 64" aria-label="Liberate mark"><path d="M10 6v42h38" fill="none" stroke="#16121d" stroke-width="7"/><path class="brush" d="M18 50C28 34 38 22 56 8" fill="none" stroke="#6d28ff" stroke-width="7" stroke-linecap="round"/><circle cx="56" cy="8" r="5" fill="#16121d"/></svg>LIBERATE</a><nav><a href="/gallery">Gallery</a><a href="/open-call">Open Call</a><a href="/tokenomics">Tokenomics</a><a href="/whitepaper">Whitepaper</a><a href="/docs">Docs</a></nav><a href="https://x.com/StudioLiberated" rel="noopener" style="color:inherit;text-decoration:none;font-family:ui-monospace,monospace;font-size:12px;letter-spacing:.12em"><span class="live-dot"></span>X · @StudioLiberated</a></header>
 <main class="page"><p class="kicker">Gallery · Liberations</p><h1>Artwork,<br><em>still moving.</em></h1><p class="lead">Every Liberation pairs one visual artist with one onchain engineer. Release Nº 01 is in studio preparation. No mint is live yet, and no contract address is official until published here.</p><canvas class="mini" id="mini" aria-label="Living artwork preview"></canvas>
 <p class="note">Preview above reacts to touch and cursor. Released editions carry living behavior into collector galleries, driven by time and Ink activity.</p>
@@ -201,4 +201,4 @@ c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect();mx=
 for(var i=0;i<9;i++){x.beginPath();for(var px=0;px<=w;px+=14){var py=h*.5+Math.sin(px*.004+t*2+i)*70*(0.4+my)+Math.cos(px*.002-t+i*1.7)*46+(i-4)*26+(mx-.5)*80*Math.sin(i);px===0?x.moveTo(px,py):x.lineTo(px,py)}
 x.strokeStyle=['#6d28ff','#c026d3','#22d3ee','#f6f1e7'][i%4];x.globalAlpha=.75;x.lineWidth=5;x.stroke()}
 x.globalAlpha=1;x.beginPath();x.arc(w*(.3+.4*mx),h*(.3+.4*my),54+Math.sin(t*3)*8,0,7);x.strokeStyle='#f6f1e7';x.lineWidth=3;x.stroke();
-requestAnimationFrame(draw)})()})();</script></body></html>
+requestAnimationFrame(draw)})()})();</script><script src="/assets/liberate-v2.js" defer></script></body></html>

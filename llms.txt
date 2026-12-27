@@ -25,3 +25,6 @@ Status: website and living preview live. Open call draft preparation live, submi
 - Never share seed phrase or private key.
 - No mint or token is live until Docs page says live.
 - Never promise yield, dividends, or price growth.
+
+## v2 upgrade (2026-12-27)
+Mobile menu on every page. Living canvas snapshot, palette shift, fullscreen, share to X. Open call application packet: copy, download, send via X. Tokenomics split presets and copy. Docs search. Mint not live, token not launched.

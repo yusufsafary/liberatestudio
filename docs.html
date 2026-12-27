@@ -173,7 +173,7 @@ input[type=range]{padding:0;accent-color:#6d28ff}
 .splitout{font-size:clamp(20px,5vw,30px);line-height:1.5}
 canvas.mini{width:100%;height:280px;display:block;border:1.5px solid #16121d;background:#16121d;box-shadow:8px 8px 0 rgba(109,40,255,.85)}
 .msg{font-family:ui-monospace,monospace;font-size:12px;line-height:1.6;margin-top:10px}
-</style></head><body><div class="progress" id="progress"></div>
+</style><link rel="stylesheet" href="/assets/liberate-v2.css"></head><body><div class="progress" id="progress"></div>
 <header class="top"><a class="brand" href="/"><svg class="mark" viewBox="0 0 64 64" aria-label="Liberate mark"><path d="M10 6v42h38" fill="none" stroke="#16121d" stroke-width="7"/><path class="brush" d="M18 50C28 34 38 22 56 8" fill="none" stroke="#6d28ff" stroke-width="7" stroke-linecap="round"/><circle cx="56" cy="8" r="5" fill="#16121d"/></svg>LIBERATE</a><nav><a href="/gallery">Gallery</a><a href="/open-call">Open Call</a><a href="/tokenomics">Tokenomics</a><a href="/whitepaper">Whitepaper</a><a href="/docs">Docs</a></nav><a href="https://x.com/StudioLiberated" rel="noopener" style="color:inherit;text-decoration:none;font-family:ui-monospace,monospace;font-size:12px;letter-spacing:.12em"><span class="live-dot"></span>X · @StudioLiberated</a></header>
 <main class="page"><p class="kicker">Docs · Status and safety</p><h1>Read status<br><em>before acting.</em></h1><p class="lead">Exact public status lives here. If a mint, token, or contract is not listed as live on this page, it is not live.</p><table><tr><th>Surface</th><th>Status</th></tr>
 <tr><td>Website</td><td>Live at liberatestudio.dev</td></tr>
@@ -198,4 +198,4 @@ document.getElementById('ckYes').onclick=function(){set('accept')};document.getE
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)e.target.classList.add('in')})},{threshold:.12});
 document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
 addEventListener('scroll',function(){var p=document.getElementById('progress');if(p){var h=document.documentElement;p.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'}},{passive:true});
-})();</script></body></html>
+})();</script><script src="/assets/liberate-v2.js" defer></script></body></html>

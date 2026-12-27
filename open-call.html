@@ -173,7 +173,7 @@ input[type=range]{padding:0;accent-color:#6d28ff}
 .splitout{font-size:clamp(20px,5vw,30px);line-height:1.5}
 canvas.mini{width:100%;height:280px;display:block;border:1.5px solid #16121d;background:#16121d;box-shadow:8px 8px 0 rgba(109,40,255,.85)}
 .msg{font-family:ui-monospace,monospace;font-size:12px;line-height:1.6;margin-top:10px}
-</style></head><body><div class="progress" id="progress"></div>
+</style><link rel="stylesheet" href="/assets/liberate-v2.css"></head><body><div class="progress" id="progress"></div>
 <header class="top"><a class="brand" href="/"><svg class="mark" viewBox="0 0 64 64" aria-label="Liberate mark"><path d="M10 6v42h38" fill="none" stroke="#16121d" stroke-width="7"/><path class="brush" d="M18 50C28 34 38 22 56 8" fill="none" stroke="#6d28ff" stroke-width="7" stroke-linecap="round"/><circle cx="56" cy="8" r="5" fill="#16121d"/></svg>LIBERATE</a><nav><a href="/gallery">Gallery</a><a href="/open-call">Open Call</a><a href="/tokenomics">Tokenomics</a><a href="/whitepaper">Whitepaper</a><a href="/docs">Docs</a></nav><a href="https://x.com/StudioLiberated" rel="noopener" style="color:inherit;text-decoration:none;font-family:ui-monospace,monospace;font-size:12px;letter-spacing:.12em"><span class="live-dot"></span>X · @StudioLiberated</a></header>
 <main class="page"><p class="kicker">Open Call · Two hands</p><h1>Bring<br><em>one hand.</em></h1><p class="lead">Visual artists bring image, feeling, and visual language. Onchain engineers bring code, behavior, and living systems. Liberate pairs one of each for a seven-day studio sprint.</p><div class="grid"><div class="card reveal"><div class="no">Hand one · Artist</div><h3>Paint, draw, sculpt</h3><p>Portfolio or sketch link is enough. Coding skill is not required. Copyright stays with artist.</p></div><div class="card reveal"><div class="no">Hand two · Engineer</div><h3>Code behavior alive</h3><p>Show generative work, contracts, shaders, or interactive systems. Visual taste grows through pairing.</p></div></div>
 <div class="card reveal"><div class="no">Application draft</div><h3>Prepare your hand</h3>
@@ -207,4 +207,4 @@ if(wallet&&!/^0x[0-9a-fA-F]{40}$/.test(wallet)){m.textContent='Wallet looks inva
 try{localStorage.setItem('liberate-apply',JSON.stringify({role:role,name:name,link:link,wallet:wallet,note:note}))}catch(e){}
 m.textContent='Draft saved on this device as '+role+'. Submission opens soon; draft stays ready here. Never send seed phrase or private key.'});
 document.getElementById('clearDraft').onclick=function(){try{localStorage.removeItem('liberate-apply')}catch(e){}f.reset();document.getElementById('applyMsg').textContent='Draft cleared.'};
-})();</script></body></html>
+})();</script><script src="/assets/liberate-v2.js" defer></script></body></html>

@@ -12,3 +12,6 @@ Read https://liberatestudio.dev/llms.txt and https://liberatestudio.dev/docs bef
 - Never ask seed phrase, private key, or wallet password.
 - Never invent contract address, supply, price, or launch date.
 - Never promise yield or price growth.
+
+## v2 upgrade (2026-12-27)
+Mobile menu on every page. Living canvas snapshot, palette shift, fullscreen, share to X. Open call application packet: copy, download, send via X. Tokenomics split presets and copy. Docs search. Mint not live, token not launched.
